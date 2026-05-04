@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskPlanner.UI", "TaskPlanner.UI\TaskPlanner.UI.csproj", "{F6DBE5AC-DA38-47EC-9DA7-406EF1CB44D6}"
+	ProjectSection(ProjectDependencies) = postProject
+		{68089259-4BEE-4DA7-A115-CEC2CE77A32F} = {68089259-4BEE-4DA7-A115-CEC2CE77A32F}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskPlanner.BLL", "TaskPlanner.BLL\TaskPlanner.BLL.csproj", "{68089259-4BEE-4DA7-A115-CEC2CE77A32F}"
+	ProjectSection(ProjectDependencies) = postProject
+		{FCB855EE-70C8-48C6-988E-3F1EE9C80CEA} = {FCB855EE-70C8-48C6-988E-3F1EE9C80CEA}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskPlanner.DAL", "TaskPlanner.DAL\TaskPlanner.DAL.csproj", "{FCB855EE-70C8-48C6-988E-3F1EE9C80CEA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F6DBE5AC-DA38-47EC-9DA7-406EF1CB44D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F6DBE5AC-DA38-47EC-9DA7-406EF1CB44D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F6DBE5AC-DA38-47EC-9DA7-406EF1CB44D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F6DBE5AC-DA38-47EC-9DA7-406EF1CB44D6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{68089259-4BEE-4DA7-A115-CEC2CE77A32F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{68089259-4BEE-4DA7-A115-CEC2CE77A32F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{68089259-4BEE-4DA7-A115-CEC2CE77A32F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{68089259-4BEE-4DA7-A115-CEC2CE77A32F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FCB855EE-70C8-48C6-988E-3F1EE9C80CEA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FCB855EE-70C8-48C6-988E-3F1EE9C80CEA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FCB855EE-70C8-48C6-988E-3F1EE9C80CEA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FCB855EE-70C8-48C6-988E-3F1EE9C80CEA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
